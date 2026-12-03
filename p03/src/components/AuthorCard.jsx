@@ -4,7 +4,7 @@ export default function AuthorCard({ name, photo, yearBorn, country, technology 
 
     return (
         <div className="card">
-            {photo && <img src={`${path}${photo}`} alt={name} className="author-photo"/>}
+            <img src={`${path}${photo}`} alt={name} className="author-photo"/>
             <div>
                 <span>{name}</span>
                 <span>({yearBorn})</span>
