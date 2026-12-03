@@ -9,6 +9,7 @@ export default function BiblioLayout() {
                 <nav>
                     <Link to="">Home</Link>
                     <Link to="authors">Liste des Auteurs</Link>
+                    <Link to="search-authors">Chercher un Auteur</Link>
                     <button onClick={() => navigator("new-author")}>Ajouter un Auteur</button>
                 </nav>
             </header>

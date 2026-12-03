@@ -3,6 +3,75 @@
   color: white;
 }
 
+.biblio-layout > header {
+  background-color: #222222;
+  color: white;
+  padding: 1rem 1.5rem;
+}
+
+.biblio-layout > header h1 {
+  margin: 0 0 1rem;
+}
+
+.biblio-layout nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.biblio-layout nav a,
+.biblio-layout nav button {
+  border: 0;
+  border-radius: 4px;
+  background: #f0f0f0;
+  color: #222;
+  cursor: pointer;
+  padding: 0.5rem 0.75rem;
+  text-decoration: none;
+  font: inherit;
+}
+
+.biblio-layout main {
+  padding: 1.5rem;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.home-actions a {
+  border-radius: 4px;
+  background: #222;
+  color: white;
+  padding: 0.65rem 0.9rem;
+  text-decoration: none;
+}
+
+.new-author form {
+  max-width: 520px;
+}
+
+.new-author .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.new-author input {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 0.5rem;
+}
+
+.new-author button {
+  cursor: pointer;
+  padding: 0.55rem 0.9rem;
+}
+
 .header > h1 > img{
   vertical-align: middle;
   margin-right: 20px;
