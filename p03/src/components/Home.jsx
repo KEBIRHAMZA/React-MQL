@@ -1,14 +1,17 @@
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 export default function Home() {
+    const navigate = useNavigate();
+
     return (
         <div className="home">
-            <h1>Gestion de Bibliothèque</h1>
-            <p>Consultez les auteurs, recherchez par nom ou par technologie, ou ajoutez un nouvel auteur.</p>
+            <h1>Bienvenue à la bibliothèque</h1>
+            <p>Retrouvez les auteurs et les technologies qu'ils ont créées.</p>
+            <h2>Que souhaitez-vous faire ?</h2>
             <div className="home-actions">
-                <Link to="authors">Voir la liste des auteurs</Link>
-                <Link to="search-authors">Chercher un auteur</Link>
-                <Link to="new-author">Ajouter un auteur</Link>
+                <button type="button" onClick={() => navigate("authors")}>Consulter les auteurs</button>
+                <button type="button" onClick={() => navigate("search-authors")}>Rechercher un auteur</button>
+                <button type="button" onClick={() => navigate("new-author")}>Ajouter un auteur</button>
             </div>
         </div>
     )

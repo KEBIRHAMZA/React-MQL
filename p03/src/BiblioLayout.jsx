@@ -7,7 +7,7 @@ export default function BiblioLayout() {
             <header>
                 <h1>Gestion de bibliotheque</h1>
                 <nav>
-                    <Link to="">Home</Link>
+                    <Link to=".">Home</Link>
                     <Link to="authors">Liste des Auteurs</Link>
                     <Link to="search-authors">Chercher un Auteur</Link>
                     <button onClick={() => navigator("new-author")}>Ajouter un Auteur</button>

@@ -8,9 +8,13 @@ export default function getAllAuthors() {
 }
 
 export function addAuthor(author) {
+    const nextId = authors.reduce(
+        (highestId, currentAuthor) => Math.max(highestId, currentAuthor.id),
+        0
+    ) + 1;
     const newAuthor = {
         ...author,
-        id: Math.max(0, ...authors.map(({ id }) => id)) + 1,
+        id: nextId,
     };
 
     authors.push(newAuthor);

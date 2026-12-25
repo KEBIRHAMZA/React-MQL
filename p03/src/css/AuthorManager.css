@@ -1,44 +1,56 @@
-.authors-list{
-    display: flex;
-    flex-wrap: wrap;
+.authors-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
 }
 
-.card{
-    margin: 5px;
-    padding: 10px;
-    width: 300px;
-    text-align: center;
-    border-radius: 5px;
-    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
-}
-
-.card:hover{
-    box-shadow: 4px 4px 10px rgba(0,0,0,0.5);
+.card {
+  overflow: hidden;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
 }
 
 .card > img {
-    width: 100%;
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background: #eee;
 }
 
-.author-name{
-    font-size: 1.2em;
-    font-weight: bold;
-    margin: 10px 0;
+.card > div {
+  padding: 0.4rem 0.8rem;
 }
 
-.search-authors{
-    margin-left: 20px;
+.card > div:first-of-type {
+  padding-top: 0.8rem;
+  font-weight: 600;
 }
 
-.search-authors > fieldset > div{
-    display: flex;
+.card > div:last-child {
+  padding-bottom: 0.8rem;
 }
 
-.search-authors > fieldset > div > label{
-    min-width: 150px;
-    margin: 5px;
+.search-authors fieldset {
+  max-width: 500px;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
 }
 
-.search-authors > fieldset > div > input{
-    margin: 5px;
+.search-authors fieldset > div {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.4rem 0;
+}
+
+@media (max-width: 480px) {
+  .search-authors fieldset > div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
 }

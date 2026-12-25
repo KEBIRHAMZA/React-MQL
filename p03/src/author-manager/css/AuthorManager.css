@@ -1,0 +1,7 @@
+.author-card{
+    width: 250px;
+}
+
+.author-card > img {
+    width: 100%;
+}

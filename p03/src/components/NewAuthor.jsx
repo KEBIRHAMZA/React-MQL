@@ -48,7 +48,7 @@ export default function NewAuthor() {
                     <input type="text" id="technology" name="technology" value={form.technology} onChange={handleChange} required />
                 </div>
                 <div className="form-group">
-                    <label htmlFor="photo">Photo (nom du fichier ) :</label>
+                    <label htmlFor="photo">Photo (nom du fichier) :</label>
                     <input type="text" id="photo" name="photo" value={form.photo} onChange={handleChange} />
                 </div>
                 <button type="submit">Ajouter</button>

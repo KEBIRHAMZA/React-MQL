@@ -34,20 +34,22 @@ export default function SearchAuthors() {
         
         return (
             <div className="search-authors">
-                <h1>Recherche d'auteurs</h1>
+                <h1>Rechercher un auteur</h1>
+                <p>Filtrez la liste en saisissant un nom ou une technologie.</p>
                 <fieldset>
-                    <legend>Donnees Recherchees : </legend>
+                    <legend>Filtres de recherche</legend>
                     <div>
-                        <label htmlFor="name">Nom de l'auteur : </label>
+                        <label htmlFor="name">Nom :</label>
                         <input type="text" size={25} id="name" name="name" 
                         onChange={changeHandler}/>
                     </div>
                     <div>
-                        <label htmlFor="techno">Technologie : </label>
+                        <label htmlFor="techno">Technologie ou langage :</label>
                         <input type="text" size={25} id="techno" name="techno" 
                         onChange={changeHandler}/>
                     </div>
                 </fieldset>
+                <p>{result.length} auteur(s) trouvé(s)</p>
             <div className="authors-list">
                 {list}
             </div>
